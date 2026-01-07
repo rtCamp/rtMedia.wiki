@@ -6,7 +6,7 @@ Thank you for your interest in contributing to rtMedia! This document provides g
 
 rtMedia is the only complete media solution for WordPress, BuddyPress and bbPress, and is WordPress.com VIP compatible.
 
-Built with a mobile-first approach, it works on mobile/tablet devices (like iPhone/iPad, Android
+Built with a mobile-first approach, it works on mobile/tablet devices (like iPhone/iPad, Android)
 
 ## Ways to Contribute
 
@@ -26,7 +26,7 @@ Fix bugs, implement features, or improve performance of the plugin.
 
 
 ### 🌍 Translations
-Help translate GoDAM into different languages for all people around the world. \
+Help translate rtMedia into different languages for all people around the world. \
 You can contribute translations to rtMedia on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/buddypress-media/)
 
 
